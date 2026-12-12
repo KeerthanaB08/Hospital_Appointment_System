@@ -1,16 +1,40 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Hospital Appointment Management System
 
-Currently, two official plugins are available:
+A web-based Hospital Appointment Management System built using React, Node.js, Express.js, and MySQL.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- Frontend: React.js, Vite, CSS
+- Backend: Node.js, Express.js
+- Database: MySQL
+- Email: Nodemailer with Gmail
 
-## React Compiler
+## Features
+- Patient appointment booking
+- View patient appointments
+- Doctor dashboard
+- Confirm and update appointment status
+- Reschedule appointments
+- Cancel appointments
+- Email notifications
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation
 
-## Expanding the ESLint configuration
+### Frontend
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+```bash
+cd backend
+npm install
+node --use-system-ca server.js
+```
+
+## Database
+Create a MySQL database named `hospital_management` and configure the database credentials in `backend/.env`.
+
+## Developer
+Keerthana B
